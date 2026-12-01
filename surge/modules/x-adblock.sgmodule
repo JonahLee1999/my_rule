@@ -4,7 +4,6 @@
 #!homepage=https://github.com/devchristian1337/loon-plugins
 #!icon=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/x.png
 #!category=AdBlock
-#!system=ios,mac
 #!date=2026-12-01
 
 # 移植自 Loon 插件 X.lpx（2026-11-06）。脚本直接引用原作者仓库，跟随上游更新。
