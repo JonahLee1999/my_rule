@@ -1,16 +1,9 @@
-#!name=X AdBlock（网页版）
-#!desc=移除 X（Twitter）网页版首页时间线里的推广帖和广告轮播，适用于 Safari 或添加到主屏幕的 x.com。X 原生 App 有证书固定，无法生效。需开启 MITM 并信任 Surge 证书。
-#!author=devchristian1337（原 Loon 插件），Surge 移植
-#!homepage=https://github.com/devchristian1337/loon-plugins
+#!name=X AdBlock
+#!desc=移除 X 网页版（Safari / 主屏幕 x.com）首页时间线的推广帖和广告轮播。X 原生 App 有证书固定，无法生效。移植自 devchristian1337/loon-plugins。
 #!icon=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/x.png
-#!category=AdBlock
-#!date=2026-12-01
-
-# 移植自 Loon 插件 X.lpx（2026-11-06）。脚本直接引用原作者仓库，跟随上游更新。
-# 未传参数时脚本使用默认值：移除推广帖、移除广告轮播；不隐藏「推荐关注」和私信提示。
 
 [Script]
-X 时间线去广告 = type=http-response,pattern=^https:\/\/(api\.x\.com|api\.twitter\.com|x\.com)\/(i\/api\/)?graphql\/[^/]+\/(HomeTimeline|HomeLatestTimeline),requires-body=1,binary-body-mode=0,timeout=10,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/X/x-adblock.js,script-update-interval=86400
+x-adblock = type=http-response,pattern=^https:\/\/(api\.x\.com|api\.twitter\.com|x\.com)\/(i\/api\/)?graphql\/[^\/]+\/(HomeTimeline|HomeLatestTimeline),requires-body=1,max-size=-1,timeout=10,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/X/x-adblock.js
 
 [MITM]
 hostname = %APPEND% x.com
