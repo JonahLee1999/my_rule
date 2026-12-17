@@ -5,8 +5,13 @@
 # https://gist.github.com/luwa61780/8fe1ccc324e77b6511192ee684abdc93
 # https://nullgen.ai/block/muse
 # https://github.com/duclm1x1/Muse-Chat-MCP
-# Cross-checked against Muse for macOS. Match the app process separately
-# in the profile for shared Graph, CDN and third-party requests.
+# https://github.com/juner922/muse-loon-rules/blob/main/MuseAI.list
+# https://github.com/byx020119/Shadowrocket-Siri/blob/main/lists/muse.list
+# https://linux.do/t/topic/2985373
+# https://urlscan.io/result/01a21fbd-7725-77aa-98bb-fa4c06e91d38/
+# Reviewed web resources and CSP on muse.ai and auth.meta.com, plus the Mac client.
+# iOS uses domain rules. Other apps using these exact shared hosts also match.
+# Keep Mac process matching in the profile for additional app requests.
 
 # Web, sign-in, API, voice, Secure VM and chat
 DOMAIN-SUFFIX,muse.ai
@@ -28,8 +33,36 @@ DOMAIN-SUFFIX,graph.meta.com
 DOMAIN,accounts.meta.com
 DOMAIN,accountscenter.meta.com
 
-# AI realtime endpoints only. Keep general Facebook and CDN traffic separate.
+# AI realtime endpoints
 DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN,genai-kepler-realtime.facebook.com
 DOMAIN,genai-waveform-realtime.facebook.com
 DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,mo-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,edge-stun.facebook.com
+
+# Hatch and Secure VM endpoints reported by community rules
+DOMAIN,hatch.ecto1.ai
+DOMAIN,node.hatch.one
+
+# Meta privacy gateways and production OHTTP relays
+DOMAIN,ohttp-gateway.atmeta.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,graph.fbpigeon.com
+DOMAIN,relay.fbpigeon.com
+
+# Shared account, API and sign-in resources
+DOMAIN,ep7.facebook.com
+DOMAIN,accountscenter.facebook.com
+DOMAIN,graph.facebook.com
+DOMAIN,connect.facebook.net
+
+# Web client, sign-in assets, media and attachments
+DOMAIN,nest-static.fbcdn.net
+DOMAIN,static.xx.fbcdn.net
+DOMAIN,scontent.xx.fbcdn.net
+DOMAIN,attachment.fbsbx.com
