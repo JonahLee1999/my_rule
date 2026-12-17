@@ -1,0 +1,35 @@
+# Muse by Meta | Surge RULE-SET | 2026-12-17
+# https://muse.ai/
+# https://github.com/v2fly/domain-list-community/blob/master/data/meta-ai
+# https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/classical/meta-ai.yaml
+# https://gist.github.com/luwa61780/8fe1ccc324e77b6511192ee684abdc93
+# https://nullgen.ai/block/muse
+# https://github.com/duclm1x1/Muse-Chat-MCP
+# Cross-checked against Muse for macOS. Match the app process separately
+# in the profile for shared Graph, CDN and third-party requests.
+
+# Web, sign-in, API, voice, Secure VM and chat
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,metaaivm.com
+
+# Content, file sharing and hosted agent apps
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+
+# Shared Meta AI endpoints (including hatch-api, graph, vm and rupload)
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,ai.meta.com
+
+# Shared account and Graph endpoints also used outside Muse
+DOMAIN-SUFFIX,auth.meta.com
+DOMAIN-SUFFIX,graph.meta.com
+DOMAIN,accounts.meta.com
+DOMAIN,accountscenter.meta.com
+
+# AI realtime endpoints only. Keep general Facebook and CDN traffic separate.
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,genai-kepler-realtime.facebook.com
+DOMAIN,genai-waveform-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
