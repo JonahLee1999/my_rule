@@ -1,7 +1,7 @@
 # NAME: Claude Full
 # UPDATED: 2026-12-26
-# TOTAL: 98
-# DOMAIN: 27, DOMAIN-SUFFIX: 59, DOMAIN-KEYWORD: 5, IP-CIDR: 4, IP-CIDR6: 2, IP-ASN: 1
+# TOTAL: 99
+# DOMAIN: 27, DOMAIN-SUFFIX: 59, DOMAIN-KEYWORD: 5, IP-CIDR: 5, IP-CIDR6: 2, IP-ASN: 1
 # FORMAT: Surge RULE-SET; policy is specified in the profile.
 # REPO: https://github.com/JonahLee1999/my_rule
 # URL: https://raw.githubusercontent.com/JonahLee1999/my_rule/main/claude.list
@@ -193,8 +193,9 @@ DOMAIN,vscode.blob.core.windows.net
 DOMAIN,update.code.visualstudio.com
 
 # User-supplied additions (2026-11-19).
-# Google FCM token host only. The shared 34.8.0.0/16 range is excluded from this list.
+# Google FCM token host and shared 34.8.0.0/16 range. The range also routes non-Claude traffic.
 DOMAIN-SUFFIX,fcmtoken.googleapis.com
+IP-CIDR,34.8.0.0/16,no-resolve
 
 # one-exit additions: shared CAPTCHA and analytics domains.
 # https://github.com/wquguru/one-exit
