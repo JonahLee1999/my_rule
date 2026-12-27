@@ -78,6 +78,12 @@ DOMAIN,unpkg.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.auth0.com
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN-SUFFIX,workos.imgix.net
+DOMAIN-SUFFIX,clerk.com
+DOMAIN-SUFFIX,clerk.accounts.dev
 DOMAIN,anthropic-com.ghost.io
 DOMAIN-SUFFIX,o1158394.ingest.us.sentry.io
 
@@ -95,6 +101,7 @@ DOMAIN-SUFFIX,statsigapi.net
 # Statsig compatibility: listed by the official Claude Code devcontainer firewall.
 DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,growthbook.io
+DOMAIN-SUFFIX,featuregates.org
 # Segment web analytics compatibility: use exact CDN/API hosts rather than all Segment domains.
 DOMAIN,cdn.segment.com
 DOMAIN,api.segment.io
@@ -108,6 +115,8 @@ DOMAIN-SUFFIX,intercom-messenger.com
 # 共享验证码服务（会影响其他网站）
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,funcaptcha.com
 
 # 按需身份验证：Claude 官方明确使用 Persona；包含 SDK、CDN 和核验页面。
 DOMAIN-SUFFIX,withpersona.com
@@ -185,7 +194,6 @@ DOMAIN,update.code.visualstudio.com
 # User-supplied additions (2026-11-19).
 # Google FCM token host only; the supplied IP range also routes non-Claude traffic.
 DOMAIN-SUFFIX,fcmtoken.googleapis.com
-IP-CIDR,34.8.0.0/16,no-resolve
 
 # one-exit additions: shared CAPTCHA and analytics domains.
 # https://github.com/wquguru/one-exit
