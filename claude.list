@@ -1,6 +1,7 @@
 # NAME: Claude Full
-# UPDATED: 2026-11-23
-# TOTAL: 90
+# UPDATED: 2026-12-26
+# TOTAL: 98
+# DOMAIN: 27, DOMAIN-SUFFIX: 59, DOMAIN-KEYWORD: 5, IP-CIDR: 4, IP-CIDR6: 2, IP-ASN: 1
 # FORMAT: Surge RULE-SET; policy is specified in the profile.
 # REPO: https://github.com/JonahLee1999/my_rule
 # URL: https://raw.githubusercontent.com/JonahLee1999/my_rule/main/claude.list
@@ -74,7 +75,7 @@ DOMAIN,cdn.tailwindcss.com
 DOMAIN,code.jquery.com
 DOMAIN,unpkg.com
 
-# 专用 CDN、认证、内容及 Sentry 项目端点
+# 专用 CDN、共享认证服务、内容及 Sentry 项目端点
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.auth0.com
@@ -146,7 +147,7 @@ DOMAIN-SUFFIX,modelcontextprotocol.io
 
 # Anthropic 入站 IP 与 ASN 兜底（不主动解析域名）
 IP-CIDR,160.79.104.0/23,no-resolve
-# Additional IPv4 ranges supplied by user (2026-11-07).
+# Additional IPv4 ranges (2026-11-07). The /21 includes the /23 above.
 IP-CIDR,153.61.224.0/22,no-resolve
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR,153.61.208.0/20,no-resolve
@@ -192,7 +193,7 @@ DOMAIN,vscode.blob.core.windows.net
 DOMAIN,update.code.visualstudio.com
 
 # User-supplied additions (2026-11-19).
-# Google FCM token host only; the supplied IP range also routes non-Claude traffic.
+# Google FCM token host only. The shared 34.8.0.0/16 range is excluded from this list.
 DOMAIN-SUFFIX,fcmtoken.googleapis.com
 
 # one-exit additions: shared CAPTCHA and analytics domains.
