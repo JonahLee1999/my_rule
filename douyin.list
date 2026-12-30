@@ -1,33 +1,55 @@
-DOMAIN-KEYWORD,core-c-lq.amemv.com
-DOMAIN-KEYWORD,core-lq.amemv.com
-DOMAIN-KEYWORD,normal-c-lq.amemv.com
-DOMAIN-KEYWORD,normal-lq.amemv.com
-DOMAIN-KEYWORD,search-quic-lq.amemv.com
-DOMAIN-KEYWORD,search-lq.amemv.com
-DOMAIN-SUFFIX,zijieapi.com
-DOMAIN-SUFFIX,ecombdapi.com
-DOMAIN-KEYWORD,-normal-hl.amemv.com
-DOMAIN-KEYWORD,-normal-c-hl.amemv.com
-DOMAIN-KEYWORD,-core-c-hl.amemv.com
-DOMAIN-KEYWORD,-normal-lf.amemv.com
-DOMAIN-KEYWORD,-normal-c-lf.amemv.com
-DOMAIN-KEYWORD,-core-c-lf.amemv.com
-DOMAIN-KEYWORD,-normal-c.amemv.com
-DOMAIN-KEYWORD,-core-lf.amemv.com
-DOMAIN-KEYWORD,-normal-m-lf.amemv.com
-DOMAIN,sso.douyin.com
-DOMAIN,www.douyin.com
-DOMAIN-SUFFIX,snssdk.com
-DOMAIN,lf3-static.bytednsdoc.com
-DOMAIN,v5-dy-o-abtest.zjcdn.com
+# Douyin / 抖音 — Surge RULE-SET
+# Updated: 2026-12-30
+# Sources (reviewed manually):
+# https://github.com/fmz200/wool_scripts/blob/main/Loon/rule/Douyin.list
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/DouYin/DouYin.list
+# https://github.com/v2fly/domain-list-community/blob/master/data/douyin
+# https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/douyin.list
+# 保留前两份清单的域名。后两份只选抖音相关条目，排除火山版、汽水音乐和通用缓存域名。
+# 建议放在广告拦截、TikTok 和 ChinaMedia 之后，让已有规则优先处理共享域名。
+
+# 主站、短链、客户端、直播与音视频资源
+DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,amemv.net
+DOMAIN-SUFFIX,awemeughun.com
+DOMAIN-SUFFIX,awemeuglang.com
+DOMAIN-SUFFIX,awemeugsoul.com
+DOMAIN-SUFFIX,awemeugwave.com
+DOMAIN-SUFFIX,boxdouyin.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinact.com
+DOMAIN-SUFFIX,douyinact.net
 DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinfe.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinmusicpromotion.com
 DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,douyinstatic.com
 DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,idouyinliving.com
+DOMAIN-SUFFIX,idouyinpic.com
+DOMAIN-SUFFIX,idouyinstatic.com
 DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,iesdouyin.net
+
+# 电商、支付、生活服务与开放平台
+DOMAIN-SUFFIX,douyinec.com
+DOMAIN-SUFFIX,douyinpay.com
+DOMAIN-SUFFIX,lifexue.com
+DOMAIN-SUFFIX,open-douyin.com
+DOMAIN-SUFFIX,ulpay.com
+
+# 共享 CDN 仅匹配指定主机
+DOMAIN,lf3-static.bytednsdoc.com
+DOMAIN,v5-dy-o-abtest.zjcdn.com
+
+# 沿用旧清单的共享域名，其他字节系应用也可能命中
+DOMAIN-SUFFIX,ecombdapi.com
 DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,ixiguavideo.com
 DOMAIN-SUFFIX,pstatp.com
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,zijieapi.com
